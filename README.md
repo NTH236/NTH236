@@ -2,7 +2,7 @@
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square)](https://github.com/NTH236) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square)](mailto:lanhgia236@gmail.com) [![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-4F46E5?style=flat-square)](https://gitfolio-ai-staging.onrender.com/u/NTH236)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square)](https://github.com/NTH236) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square)](mailto:lanhgia236@gmail.com)
 
 ## Tech Stack
 
